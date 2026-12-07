@@ -121,25 +121,25 @@ function transitionToScreen(targetName) {
   const fromEl = screens[state.activeScreen];
   const toEl = screens[targetName];
   state.activeScreen = targetName;
-  if(targetName != "intro") musicPlayer.showBar();
+
+  if (targetName !== "intro") musicPlayer.showBar();
 
   fromEl.classList.remove("active", "entering");
   fromEl.classList.add("leaving");
 
-  //They have slight overlap
   setTimeout(() => {
     toEl.classList.remove("leaving");
     toEl.classList.add("entering");
-  }, 220);
+  }, 240);
 
   setTimeout(() => {
     fromEl.classList.remove("leaving");
-  }, 680);
+  }, 380);
 
   setTimeout(() => {
     toEl.classList.remove("entering");
     toEl.classList.add("active");
-  }, 940);
+  }, 720);
 }
 
 /* --- Intro Sequence --- */
@@ -579,11 +579,13 @@ const musicPlayer = {
   audio: new Audio(),
   queue: [],
   index: 0,
+  currentSrc: null,
   isPlaying: false,
   userPaused: false,
   targetVolume: 0.25,
   fadeTimer: null,
   hideTimer: null,
+  unlockHandler: null,
 
   shuffle(list, avoidFirstSrc = null) {
     const arr = [...list];
@@ -612,6 +614,10 @@ const musicPlayer = {
     this.audio.preload = "auto";
     this.audio.volume = 0;
 
+    // Pre-assign first track so play() fires synchronously on the first real tap
+    this.currentSrc = this.queue[0].src;
+    this.audio.src = this.currentSrc;
+
     this.audio.addEventListener("ended", () => this.next(true));
     this.audio.addEventListener("error", () => {
       if (this.tracks.length > 1) this.next(true);
@@ -635,16 +641,23 @@ const musicPlayer = {
       });
     }
 
-    // Unlock audio on the user's first tap or keypress anywhere
-    const unlock = () => {
+    // Stays armed across clicks until mobile browser audio actually unlocks
+    this.unlockHandler = () => {
       if (!this.isPlaying && !this.userPaused) {
         this.playCurrent();
       }
     };
-    document.addEventListener("pointerdown", unlock, { once: true });
-    document.addEventListener("keydown", unlock, { once: true });
+    document.addEventListener("click", this.unlockHandler);
+    document.addEventListener("keydown", this.unlockHandler);
 
     this.updateUI();
+  },
+
+  clearUnlockListeners() {
+    if (!this.unlockHandler) return;
+    document.removeEventListener("click", this.unlockHandler);
+    document.removeEventListener("keydown", this.unlockHandler);
+    this.unlockHandler = null;
   },
 
   peek(duration = 4000) {
@@ -683,19 +696,21 @@ const musicPlayer = {
     const track = this.queue[this.index];
     if (!track) return;
 
-    if (!this.audio.src.endsWith(encodeURI(track.src))) {
+    if (this.currentSrc !== track.src) {
+      this.currentSrc = track.src;
       this.audio.src = track.src;
     }
 
     try {
       await this.audio.play();
       this.isPlaying = true;
+      this.clearUnlockListeners();
       this.fadeIn();
     } catch {
       this.isPlaying = false;
     }
     this.updateUI();
-    this.peek(4000);
+    if (this.isPlaying) this.peek(4000);
   },
 
   toggle() {
@@ -743,7 +758,7 @@ const musicPlayer = {
       ? `Now playing: ${label}`
       : this.userPaused
         ? `Paused · ${label}`
-        : `${label}`;
+        : `Tap to play · ${label}`;
   }
 };
 

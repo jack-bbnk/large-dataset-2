@@ -4,6 +4,8 @@ THE ENTIRE STYLE WAS AI CODED, I HATE CSS SO LOWKEY COULD *NOT* BE FUCKED
 
 
 :root {
+  color-scheme: dark only;
+  forced-color-adjust: none;
   --bg: #070811;
   --glass: rgba(16, 19, 34, 0.56);
   --glass-strong: rgba(19, 22, 40, 0.78);
@@ -166,63 +168,63 @@ body {
   min-height: 100vh;
   min-height: 100dvh;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   place-items: center;
+  overflow-x: hidden;
+  overflow-x: clip;
   padding: max(1.25rem, env(safe-area-inset-top)) 1.15rem max(1.25rem, env(safe-area-inset-bottom));
 }
 
 .screen {
   grid-area: 1 / 1;
   width: 100%;
-  max-width: 600px;
+  min-width: 0;
+  max-width: min(600px, 100%);
   display: none;
   opacity: 0;
-  transform: scale(0.84);
+  transform: translate3d(0, 0, 0) scale(0.92);
   pointer-events: none;
 }
 
 .screen.active {
   display: block;
   opacity: 1;
-  transform: scale(1);
+  transform: translate3d(0, 0, 0) scale(1);
   pointer-events: auto;
 }
 
-/*zooms up from small & transparent */
 .screen.entering {
   display: block;
-  animation: screen-zoom-in 0.72s var(--ease-cinema) forwards;
+  will-change: transform, opacity;
+  animation: screen-zoom-in 0.46s var(--ease-cinema) forwards;
 }
 
-/*zooms toward YOU & fades out */
 .screen.leaving {
   display: block;
   pointer-events: none;
-  animation: screen-zoom-out 0.65s var(--ease-zoom-out) forwards;
+  will-change: transform, opacity;
+  animation: screen-zoom-out 0.36s var(--ease-zoom-out) forwards;
 }
 
 @keyframes screen-zoom-in {
   from {
     opacity: 0;
-    transform: scale(0.82);
-    filter: blur(6px);
+    transform: translate3d(0, 0, 0) scale(0.9);
   }
   to {
     opacity: 1;
-    transform: scale(1);
-    filter: blur(0);
+    transform: translate3d(0, 0, 0) scale(1);
   }
 }
 
 @keyframes screen-zoom-out {
   from {
     opacity: 1;
-    transform: scale(1);
-    filter: blur(0);
+    transform: translate3d(0, 0, 0) scale(1);
   }
   to {
     opacity: 0;
-    transform: scale(1.38);
-    filter: blur(8px);
+    transform: translate3d(0, 0, 0) scale(1.14);
   }
 }
 
