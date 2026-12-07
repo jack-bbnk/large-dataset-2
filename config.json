@@ -1,0 +1,61 @@
+{
+    "scriptUrl": "https://script.google.com/macros/s/AKfycbxDiQOHv-9MAPM64AtMiL-XIvwnYJ0krYwD7vasLcDdhAW2qb5ovbYJ8vzvhClN9YdV/exec",
+    "title": "Large Data Set 2",
+    "subtitle": "The Royal RarStek Rewards 2026",
+    "logoPath": "assets/rarstek_logo_square.png",
+    "hideSelfFromOptions": true,
+    "friends": [
+        { "name": "pigeon", "avatar": "assets/avatars/pigeon_avatar.webp"},
+        { "name": "Brad", "avatar": "assets/avatars/brad_avatar.webp"},
+        { "name": "Curt", "avatar": "assets/avatars/curt_avatar.webp"},
+        { "name": "Jack", "avatar": "assets/avatars/jack_avatar.webp"},
+        { "name": "Kayla", "avatar": "assets/avatars/kayla_avatar.webp"},
+        { "name": "Jacob", "avatar": "assets/avatars/jacob_avatar.webp"},
+        { "name": "Kirn", "avatar": "assets/avatars/kirn_avatar.webp"},
+        { "name": "Wellard", "avatar": "assets/avatars/wellard_avatar.webp"}
+    ],
+    "music": [
+        {
+            "title": "Crazy For You",
+            "artist": "Lana Del Rey",
+            "src": "assets/music/CrazyForYou_LanaDelRey.mp3"
+        },
+        {
+            "title": "Back To Me",
+            "artist": "The Marías",
+            "src": "assets/music/BackToMe_TheMarías.mp3"
+        },
+        {
+            "title": "Fear, Sex",
+            "artist": "Magdalena Bay",
+            "src": "assets/music/FearSex_MagdalenaBay.mp3"
+        },
+        {
+            "title": "Gwen",
+            "artist": "Coco O.",
+            "src": "assets/music/Gwen_CocoO.mp3"
+        },
+        {
+            "title": "A Lot's Gonna Change",
+            "artist": "Weyes Blood",
+            "src": "assets/music/LotGottaChange_WeyesBlood.mp3"
+        }
+    ],
+    "questions": [
+        {
+            "id": "q1",
+            "category": "Act I · The First Category",
+            "text": "This is the first question. Pick anyone for now, since I am just testing!"
+        },
+        {
+            "id": "q2",
+            "category": "Act II · The Second Category",
+            "text": "This is the second question. Pick anyone for now, since I am just testing!"
+        },
+        {
+            "id": "q3",
+            "category": "Act III · The Third Category",
+            "text": "This is the third question. Pick anyone for now, since I am just testing!"
+        }
+    ]
+}

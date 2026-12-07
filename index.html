@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Large Data Set 2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Cool Splodges in the background! -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="splodge s1"></div>
+    <div class="splodge s2"></div>
+    <div class="splodge s3"></div>
+    <div class="splodge s4"></div>
+    <div class="splodge s5"></div>
+    <div class="splodge s6"></div>
+    <div class="ambient-grain"></div>
+    <div class="ambient-vignette"></div>
+  </div>
+
+  <main class="stage">
+    <!-- PART 1: Intro Screen -->
+    <section id="screen-intro" class="screen active">
+      <div class="intro-content" id="intro-content">
+        <div class="logo-frame">
+          <img id="app-logo" src="" alt="Large Data Set 2 Logo" />
+        </div>
+        <div class="intro-title-wrap">
+          <h1 id="app-title" class="display-title">Large Data Set 2</h1>
+          <p id="app-subtitle" class="intro-subtitle"></p>
+        </div>
+      </div>
+      <button id="btn-skip-intro" class="skip-hint" type="button"></button>
+    </section>
+
+    <!-- PART 1B: Resume Session (shown only if saved progress exists) -->
+    <section id="screen-resume" class="screen">
+      <div class="glass-card center">
+        <span class="eyebrow">Welcome Back, I GUESS</span>
+        <div id="resume-avatar" class="avatar-square large"></div>
+        <h2 id="resume-heading" class="section-title"></h2>
+        <p id="resume-meta" class="muted"></p>
+        <div class="actions">
+          <button id="btn-resume-continue" class="btn-gold" type="button">Continue</button>
+          <button id="btn-resume-reset" class="btn-ghost" type="button">Not me / Start fresh</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 2: Choose Who You Are -->
+    <section id="screen-voter" class="screen">
+      <div class="glass-card">
+        <div class="card-top center">
+          <span class="eyebrow">Anti-Schizophrenia Test</span>
+          <h2 class="section-title">Who are you?</h2>
+          <p class="muted">Select your name. You will NOT be able to vote for yourself in any of the questions.</p>
+        </div>
+        <div id="voter-grid" class="option-grid"></div>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: The Questions -->
+    <section id="screen-quiz" class="screen">
+      <div class="glass-card quiz-card">
+        <div class="quiz-header">
+          <button id="btn-back" class="btn-icon" type="button" aria-label="Previous question">
+            ← Back
+          </button>
+          <button id="btn-open-map" class="counter-pill" type="button" title="Jump to any question">
+            <span id="question-counter">1 / 100</span>
+            <span class="pill-caret">▾</span>
+          </button>
+        </div>
+
+        <div class="progress-track">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+
+        <div id="question-stage" class="question-stage">
+          <span id="question-category" class="eyebrow"></span>
+          <h2 id="question-text" class="question-text"></h2>
+          <div id="answer-grid" class="option-grid"></div>
+        </div>
+
+        <p id="cheeky-toast" class="cheeky-toast" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- SCREEN 4: Review & Submit -->
+    <section id="screen-submit" class="screen">
+      <div class="glass-card">
+        <div class="card-top center">
+          <span class="eyebrow">Confirm CHoices</span>
+          <h2 class="section-title">Finished?</h2>
+          <p id="submit-summary" class="muted"></p>
+        </div>
+
+        <div id="review-list" class="review-list"></div>
+
+        <div class="actions">
+          <button id="btn-fix-missing" class="btn-outline hidden" type="button"></button>
+          <button id="btn-submit" class="btn-gold" type="button">Submit Votes</button>
+          <button id="btn-review-back" class="btn-ghost" type="button">← Back to last question</button>
+        </div>
+        <p id="submit-status" class="muted center"></p>
+      </div>
+    </section>
+
+    <!-- SCREEN 5: Confirmation -->
+    <section id="screen-done" class="screen">
+      <div class="glass-card center">
+        <span class="eyebrow">Votes Confirmed</span>
+        <div class="done-badge">✦</div>
+        <h2 class="section-title">Your data has been TAKEN!</h2>
+        <p class="muted">
+          Your votes are in! See you at awards night >:&rbrack;
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL: Voter Confirmation (Rounded Square PFP) -->
+  <div id="modal-confirm-voter" class="modal-backdrop" aria-hidden="true">
+    <div class="glass-card modal-card center" role="dialog" aria-modal="true" aria-labelledby="confirm-voter-name">
+      <span class="eyebrow">Confirm Identity</span>
+      <div id="confirm-avatar" class="avatar-square xlarge"></div>
+      <h3 id="confirm-voter-name" class="section-title"></h3>
+      <p class="muted">Make sure this is you. You will not be able to submit votes again. I will kill myself if it gets messed up.</p>
+      <div class="actions">
+        <button id="btn-voter-confirm" class="btn-gold" type="button">Confirm</button>
+        <button id="btn-voter-cancel" class="btn-ghost" type="button">Fuuuuck I'm stupid, that's not me</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: 100+ Question Navigator Drawer -->
+  <div id="modal-map" class="modal-backdrop" aria-hidden="true">
+    <div class="glass-card modal-card map-card" role="dialog" aria-modal="true" aria-label="Question navigator">
+      <div class="map-header">
+        <div>
+          <span class="eyebrow">Navigator</span>
+          <h3 class="map-title">Jump to Question</h3>
+        </div>
+        <button id="btn-close-map" class="btn-icon" type="button">Close ✕</button>
+      </div>
+      <div id="map-grid" class="map-grid"></div>
+    </div>
+  </div>
+
+  <!-- Floating Background Music -->
+  <aside id="music-bar" class="music-bar hidden-intro" aria-label="Background music player">
+    <button id="btn-music-toggle" class="music-btn" type="button" aria-label="Play or pause music" title="Play / Pause">
+      ▶
+    </button>
+    <div class="music-meta">
+      <span class="music-dot" aria-hidden="true"></span>
+      <span id="music-now-playing" class="music-text"></span>
+    </div>
+    <button id="btn-music-next" class="music-btn" type="button" aria-label="Next song" title="Next track">
+      ⏭
+    </button>
+  </aside>
+
+  <button id="btn-music-tab" class="music-tab" type="button" aria-label="Show music controls">
+    <span class="music-dot" aria-hidden="true"></span>
+    <span>♪</span>
+    <span class="music-tab-chevron" aria-hidden="true">▴</span>
+  </button>
+
+  <script src="app.js"></script>
+</body>
+</html>
