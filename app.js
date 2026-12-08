@@ -270,7 +270,16 @@ function renderQuestion() {
     `${(answeredCount / questions.length) * 100}%`;
 
   const catEl = document.getElementById("question-category");
-  catEl.textContent = question.category || `Question ${state.currentIndex + 1}`;
+  catEl.textContent = "";
+  catEl.append(
+    document.createTextNode(question.category || `Question ${state.currentIndex + 1}`)
+  );
+  if (question.isNew) {
+    const badge = document.createElement("span");
+    badge.className = "new-badge";
+    badge.textContent = "✦ New";
+    catEl.append(badge);
+  }
   document.getElementById("question-text").textContent = question.text;
   document.getElementById("cheeky-toast").textContent = "";
 

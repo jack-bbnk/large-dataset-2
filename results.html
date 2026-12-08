@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark only" />
+  <meta name="theme-color" content="#070811" />
+  <title>Large Data Set 2 — Awards Night Results</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="results.css" />
+</head>
+<body>
+  <!-- Same Background Effect -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="splodge s1"></div>
+    <div class="splodge s2"></div>
+    <div class="splodge s3"></div>
+    <div class="splodge s4"></div>
+    <div class="splodge s5"></div>
+    <div class="splodge s6"></div>
+    <div class="ambient-grain"></div>
+    <div class="ambient-vignette"></div>
+  </div>
+
+  <!-- Confetti Sparkle Layer -->
+  <div id="sparkle-layer" class="sparkle-layer" aria-hidden="true"></div>
+
+  <main class="results-stage">
+
+    <!-- VIEW 1: CSV UPLOAD / SETUP -->
+    <section id="view-upload" class="r-view active">
+      <div class="glass-card upload-card center">
+        <div class="logo-frame small-logo">
+          <img id="res-logo" src="" alt="Logo" />
+        </div>
+        <span class="eyebrow">Awards Night</span>
+        <h1 id="res-title" class="display-title results-title">Large Data Set 2</h1>
+        <p class="muted">
+          The Royal RarStek Awards 2026
+        </p>
+
+        <label id="drop-zone" class="drop-zone" for="csv-file-input">
+          <input id="csv-file-input" type="file" accept=".csv,text/csv" hidden />
+          <span class="drop-icon">✦</span>
+          <span class="drop-headline">The Secret Results Data Goes Here</span>
+          <span class="drop-sub"></span>
+        </label>
+
+        <p id="upload-error" class="cheeky-toast"></p>
+
+      </div>
+    </section>
+
+    <!-- VIEW 2: SLIDE-BY-SLIDE PRESENTER -->
+    <section id="view-presenter" class="r-view">
+      <!-- Top Control Toolbar -->
+      <!-- Top Control Toolbar -->
+      <header class="presenter-bar glass-pill">
+        <div class="bar-group">
+          <button id="btn-map" class="counter-pill" type="button" title="Jump to any question (M)">
+            <span id="slide-counter">1 / 100</span>
+            <span class="pill-caret">▾</span>
+          </button>
+        </div>
+
+        <div class="bar-group">
+          <button id="btn-export-slide" class="tool-btn" type="button" title="Download full 16:9 dark awards slide PNG">
+            ↓ Slide PNG
+          </button>
+          <button id="btn-fullscreen" class="tool-btn icon-only" type="button" title="Toggle Fullscreen (F)">
+            ⛶
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Slide Glass Card -->
+      <article class="glass-card slide-card">
+        <div class="slide-header center">
+          <span id="slide-category" class="eyebrow"></span>
+          <h2 id="slide-question" class="slide-question"></h2>
+        </div>
+
+        <div class="slide-body">
+          <div id="reveal-curtain" class="reveal-curtain">
+            <div class="curtain-emblem">✦</div>
+            <p class="muted">And the 'winner' is...</p>
+            <button id="btn-reveal" class="btn-gold reveal-btn" type="button">
+              Reveal Results
+            </button>
+            <span class="shortcut-hint"></span>
+          </div>
+
+          <!-- Revealed Results Grid -->
+          <div id="results-layout" class="results-layout hidden">
+            <div class="chart-panel">
+              <div class="chart-wrap">
+                <canvas id="chart-canvas"></canvas>
+              </div>
+            </div>
+
+            <div class="details-panel">
+              <!-- Crowned Winner Card -->
+              <div id="winner-box" class="winner-box">
+                <span id="winner-label" class="eyebrow">Winner</span>
+                <div class="winner-row">
+                  <div id="winner-avatars" class="winner-avatars"></div>
+                  <div class="winner-info">
+                    <h3 id="winner-names" class="winner-names"></h3>
+                    <p id="winner-stat" class="winner-stat"></p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Full Vote Breakdown -->
+              <div id="breakdown-list" class="breakdown-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <footer class="slide-footer">
+          <button id="btn-prev" class="btn-icon" type="button">← Previous</button>
+          <div class="slide-progress-track">
+            <div id="slide-progress-fill" class="progress-fill"></div>
+          </div>
+          <button id="btn-next" class="btn-icon" type="button">Next →</button>
+        </footer>
+      </article>
+    </section>
+
+    <!-- VIEW 3: GRAND FINALE OVERALL AWARDS -->
+    <section id="view-awards" class="r-view">
+      <div class="glass-card awards-card">
+        <div class="awards-top">
+          <div>
+            <span class="eyebrow">Grand Finale</span>
+            <h2 class="section-title">Overall Awards &amp; Statistics</h2>
+          </div>
+          <div class="bar-group">
+            <button id="btn-back-to-slides" class="tool-btn" type="button">← Back to Questions</button>
+            <button id="btn-change-csv" class="tool-btn" type="button">Load Different CSV</button>
+          </div>
+        </div>
+
+        <div id="awards-stats-grid" class="awards-stats-grid"></div>
+
+        <div class="awards-section-head">
+          <span class="eyebrow">Fancy Stats</span>
+        </div>
+        <div id="awards-superlatives" class="superlatives-grid"></div>
+
+        <div class="awards-section-head">
+          <span class="eyebrow">Most Question Wins — Leaderboard</span>
+        </div>
+        <div id="awards-leaderboard" class="leaderboard-list"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL: JUMP TO QUESTION (SEARCHABLE FOR 100+ QUESTIONS) -->
+  <div id="modal-slide-map" class="modal-backdrop" aria-hidden="true">
+    <div class="glass-card modal-card slide-map-card" role="dialog" aria-modal="true" aria-label="Jump to question">
+      <div class="map-header">
+        <div>
+          <span class="eyebrow">Jump to Slide</span>
+          <h3 class="map-title">All Questions</h3>
+        </div>
+        <button id="btn-close-slide-map" class="btn-icon" type="button">Close ✕</button>
+      </div>
+      <input
+        id="map-search"
+        class="map-search"
+        type="search"
+        placeholder="Search questions or categories..."
+        autocomplete="off"
+      />
+      <div id="slide-map-list" class="slide-map-list"></div>
+    </div>
+  </div>
+
+  <!-- Chart.js + DataLabels Plugin -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
+  <script src="results.js"></script>
+</body>
+</html>

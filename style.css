@@ -884,7 +884,7 @@ body {
 
 
 /* =========================================================
-   MOBILE OVERFLOW FIX (REVIEW SCREEN & FLEX/GRID BLOWOUT)
+   Mobile Overflow Fixes
    ========================================================= */
 .stage,
 .modal-backdrop {
@@ -921,7 +921,7 @@ body {
 }
 
 /* =========================================================
-   FLOATING "NOW PLAYING" BAR
+   'Now Playing' Bar
    ========================================================= */
 .stage {
   padding-bottom: max(4.75rem, calc(4.25rem + env(safe-area-inset-bottom)));
@@ -1018,7 +1018,7 @@ body {
 }
 
 /* =========================================================
-   MOBILE-ONLY COLLAPSIBLE MUSIC PILL
+   Collapsible Music for Mobile Display
    ========================================================= */
 .music-tab {
   display: none;
@@ -1079,4 +1079,60 @@ body {
     box-shadow: 0 0 10px rgba(230, 194, 114, 0.85);
     animation: music-pulse 1.8s ease-in-out infinite;
   }
+}
+
+/* =========================================================
+   'New' Badge
+   ========================================================= */
+#question-category,
+#slide-category {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+#slide-category {
+  justify-content: center;
+}
+
+.new-badge {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #161108;
+  background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+  box-shadow: 0 0 14px rgba(230, 194, 114, 0.38);
+  line-height: 1.2;
+}
+
+.new-badge::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 25%,
+    rgba(255, 255, 255, 0.65) 50%,
+    transparent 75%
+  );
+  transform: translateX(-120%);
+  animation: badge-shimmer 3.4s ease-in-out infinite;
+}
+
+@keyframes badge-shimmer {
+  0%, 62% { transform: translateX(-120%); }
+  100%    { transform: translateX(130%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .new-badge::after { animation: none; }
 }

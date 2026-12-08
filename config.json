@@ -39,23 +39,924 @@
             "title": "A Lot's Gonna Change",
             "artist": "Weyes Blood",
             "src": "assets/music/LotGottaChange_WeyesBlood.mp3"
+        },
+        {
+            "title": "Better in the Dark",
+            "artist": "Jordana, TV Girl",
+            "src": "assets/music/BetterInTheDark_Jordana.mp3"
+        },
+        {
+            "title": "If I Get High",
+            "artist": "Nothing But Thieves",
+            "src": "assets/music/IfIGetHigh_NothingButThieves.mp3"
+        },
+        {
+            "title": "The Whims of Fate",
+            "artist": "Lyn",
+            "src": "assets/music/WhimsFate_Lyn.mp3"
         }
     ],
     "questions": [
         {
             "id": "q1",
-            "category": "Act I · The First Category",
-            "text": "This is the first question. Pick anyone for now, since I am just testing!"
+            "category": "SECTION I · The Archived Large Dataset 2 Questions",
+            "text": "Who will survive a zombie apocalypse (the longest)?",
+            "isNew": true
         },
         {
             "id": "q2",
-            "category": "Act II · The Second Category",
-            "text": "This is the second question. Pick anyone for now, since I am just testing!"
+            "category": "SECTION I · The Archived Large Dataset 2 Questions",
+            "text": "Who would have the best intro?",
+            "isNew": true
         },
         {
             "id": "q3",
-            "category": "Act III · The Third Category",
-            "text": "This is the third question. Pick anyone for now, since I am just testing!"
+            "category": "SECTION I · The Archived Large Dataset 2 Questions",
+            "text": "Question 3: With a Vengance",
+            "isNew": true
+        },
+        {
+            "id": "q4",
+            "category": "SECTION I · The Archived Large Dataset 2 Questions",
+            "text": "Who would have the best outro?",
+            "isNew": true
+        },
+        {
+            "id": "q5",
+            "category": "SECTION I · The Archived Large Dataset 2 Questions",
+            "text": "Who would snore the most?",
+            "isNew": true
+        },
+        {
+            "id": "q6",
+            "category": "SECTION II · Gaming",
+            "text": "Who is the best Rainbow Six Siege Player?",
+            "isNew": false
+        },
+        {
+            "id": "q7",
+            "category": "SECTION II · Gaming",
+            "text": "Who is the best Valorant (ew) Player?",
+            "isNew": false
+        },
+        {
+            "id": "q8",
+            "category": "SECTION II · Gaming",
+            "text": "Who is the best Overwatch Player?",
+            "isNew": false
+        },
+        {
+            "id": "q9",
+            "category": "SECTION II · Gaming",
+            "text": "Who is the best Apex Legends Player?",
+            "isNew": true
+        },
+        {
+            "id": "q10",
+            "category": "SECTION II · Gaming",
+            "text": "Who is the best Lethal Company Player?",
+            "isNew": true
+        },
+        {
+            "id": "q11",
+            "category": "SECTION II · Gaming",
+            "text": "Who is the best Jackbox Player?",
+            "isNew": false
+        },
+        {
+            "id": "q12",
+            "category": "SECTION II · Gaming",
+            "text": "Who gets alien the most in Push the Button?",
+            "isNew": false
+        },
+        {
+            "id": "q13",
+            "category": "SECTION II · Gaming",
+            "text": "shittest alien in push the button",
+            "isNew": false
+        },
+        {
+            "id": "q14",
+            "category": "SECTION II · Gaming",
+            "text": "Who is the best Minecraft Player?",
+            "isNew": false
+        },
+        {
+            "id": "q15",
+            "category": "SECTION II · Gaming",
+            "text": "Best Smasher (Nintendo Switch)",
+            "isNew": false
+        },
+        {
+            "id": "q16",
+            "category": "SECTION II · Gaming",
+            "text": "Best Smasher (irl)",
+            "isNew": false
+        },
+        {
+            "id": "q17",
+            "category": "SECTION II · Gaming",
+            "text": "Who is the most RGB (gaming / room / setup)?",
+            "isNew": false
+        },
+        {
+            "id": "q18",
+            "category": "SECTION II · Gaming",
+            "text": "Who likes Loba Apex Legends the most",
+            "isNew": true
+        },
+        {
+            "id": "q19",
+            "category": "SECTION II · Gaming",
+            "text": "Who is most 'GG' person when playing a game?",
+            "isNew": false
+        },
+        {
+            "id": "q20",
+            "category": "SECTION II · Gaming",
+            "text": "Who is the most 'fucking kill yourself' person when playing a game?",
+            "isNew": false
+        },
+        {
+            "id": "21",
+            "category": "SECTION II · Gaming",
+            "text": "Who is the best Codewords Spymaster?",
+            "isNew": true
+        },
+        {
+            "id": "q22",
+            "category": "SECTION II · Gaming",
+            "text": "Who is the worst Codewords Spymaster?",
+            "isNew": true
+        },
+        {
+            "id": "q23",
+            "category": "SECTION III · Current Events",
+            "text": "Most up to date with sports news",
+            "isNew": false
+        },
+        {
+            "id": "q24",
+            "category": "SECTION III · Current Events",
+            "text": "Most up to date with game and tech news",
+            "isNew": false
+        },
+        {
+            "id": "q25",
+            "category": "SECTION III · Current Events",
+            "text": "Most up to date with music news",
+            "isNew": false
+        },
+        {
+            "id": "q26",
+            "category": "SECTION III · Current Events",
+            "text": "Most up to date with 'general' news",
+            "isNew": false
+        },
+        {
+            "id": "q27",
+            "category": "SECTION III · Current Events",
+            "text": "Knows the most weird or random facts",
+            "isNew": false
+        },
+        {
+            "id": "q28",
+            "category": "SECTION III · Current Events",
+            "text": "Most likely to base all their beliefs on JUST science",
+            "isNew": false
+        },
+        {
+            "id": "q29",
+            "category": "SECTION III · Current Events",
+            "text": "Most controversial opinions",
+            "isNew": false
+        },
+        {
+            "id": "q30",
+            "category": "SECTION III · Current Events",
+            "text": "Who would make the best Prime Minister / President?",
+            "isNew": true
+        },
+        {
+            "id": "q31",
+            "category": "SECTION IV · Music",
+            "text": "Most depressed music taste",
+            "isNew": false
+        },
+        {
+            "id": "q32",
+            "category": "SECTION IV · Music",
+            "text": "Most happy / cheerful music taste",
+            "isNew": false
+        },
+        {
+            "id": "q33",
+            "category": "SECTION IV · Music",
+            "text": "Who is the best at CREATING music?",
+            "isNew": false
+        },
+        {
+            "id": "q34",
+            "category": "SECTION IV · Music",
+            "text": "Who is the best at PLAYING music?",
+            "isNew": false
+        },
+        {
+            "id": "q35",
+            "category": "SECTION IV · Music",
+            "text": "Who would have the best producer tag?",
+            "isNew": true
+        },
+        {
+            "id": "q36",
+            "category": "SECTION IV · Music",
+            "text": "Who would sing the best / have the most vocal range?",
+            "isNew": true
+        },
+        {
+            "id": "q37",
+            "category": "SECTION V · Hobbies",
+            "text": "Who is the best photographer?",
+            "isNew": false
+        },
+        {
+            "id": "q38",
+            "category": "SECTION V · Hobbies",
+            "text": "Who wastes their money the most?",
+            "isNew": false
+        },
+        {
+            "id": "q39",
+            "category": "SECTION V · Hobbies",
+            "text": "Who has the most unique skill (of any sort)?",
+            "isNew": false
+        },
+        {
+            "id": "q40",
+            "category": "SECTION V · Hobbies",
+            "text": "Most likely to base their personality on their astrological sign",
+            "isNew": false
+        },
+        {
+            "id": "q41",
+            "category": "SECTION V · Hobbies",
+            "text": "Who is probably the best chef?",
+            "isNew": false
+        },
+        {
+            "id": "q42",
+            "category": "SECTION V · Hobbies",
+            "text": "Who is probably the best baker?",
+            "isNew": true
+        },
+        {
+            "id": "q43",
+            "category": "SECTION V · Hobbies",
+            "text": "Who is the most unhinged artist?",
+            "isNew": true
+        },
+        {
+            "id": "q44",
+            "category": "SECTION V · Hobbies",
+            "text": "Who is the biggest 'weeb'?",
+            "isNew": false
+        },
+        {
+            "id": "q45",
+            "category": "SECTION V · Hobbies",
+            "text": "Most likely to go on 'My Strange Addictions'",
+            "isNew": false
+        },
+        {
+            "id": "q46",
+            "category": "SECTION V · Hobbies",
+            "text": "Who is the biggest tech nerd?",
+            "isNew": false
+        },
+        {
+            "id": "q47",
+            "category": "SECTION V · Hobbies",
+            "text": "Who reads the most?",
+            "isNew": true
+        },
+        {
+            "id": "q48",
+            "category": "SECTION V · Hobbies",
+            "text": "Who has watched the most movies?",
+            "isNew": false
+        },
+        {
+            "id": "q49",
+            "category": "SECTION V · Hobbies",
+            "text": "Who has played the most video games?",
+            "isNew": false
+        },
+        {
+            "id": "q50",
+            "category": "SECTION V · Hobbies",
+            "text": "Who is the worst with technology?",
+            "isNew": false
+        },
+        {
+            "id": "q51",
+            "category": "SECTION V · Hobbies",
+            "text": "Who has the best taste in films and TV?",
+            "isNew": false
+        },
+        {
+            "id": "q52",
+            "category": "SECTION V · Hobbies",
+            "text": "Who has the worst taste in films and TV?",
+            "isNew": false
+        },
+        {
+            "id": "q53",
+            "category": "SECTION V · Hobbies",
+            "text": "Who has the coolest collection (of something)?",
+            "isNew": true
+        },
+        {
+            "id": "q54",
+            "category": "SECTION V · Hobbies",
+            "text": "Who would be the best at DIY?",
+            "isNew": true
+        },
+        {
+            "id": "q55",
+            "category": "SECTION V · Hobbies",
+            "text": "Who would be the worst at DIY?",
+            "isNew": true
+        },
+        {
+            "id": "q56",
+            "category": "SECTION V · Hobbies",
+            "text": "Who definitely has the most merchandise for something?",
+            "isNew": true
+        },
+        {
+            "id": "q58",
+            "category": "SECTION VI · Events",
+            "text": "Most likely to fall into a hole whilst under the influence of alcohol",
+            "isNew": false
+        },
+        {
+            "id": "q59",
+            "category": "SECTION VI · Events",
+            "text": "Most likely to lose all their money gambling",
+            "isNew": false
+        },
+        {
+            "id": "q60",
+            "category": "SECTION VI · Events",
+            "text": "Biggest alcoholic",
+            "isNew": false
+        },
+        {
+            "id": "q61",
+            "category": "SECTION VI · Events",
+            "text": "Most on time to events",
+            "isNew": true
+        },
+        {
+            "id": "q62",
+            "category": "SECTION VI · Events",
+            "text": "Least on time to events",
+            "isNew": true
+        },
+        {
+            "id": "q63",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most Likely to attempt sexual intercourse with an inanimate object (that is not a sex toy)",
+            "isNew": false
+        },
+        {
+            "id": "q64",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most interesting in conversation",
+            "isNew": false
+        },
+        {
+            "id": "q65",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most supportive person",
+            "isNew": false
+        },
+        {
+            "id": "q66",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Gayest",
+            "isNew": false
+        },
+        {
+            "id": "q67",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Not gayest",
+            "isNew": false
+        },
+        {
+            "id": "q68",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most homophobic",
+            "isNew": false
+        },
+        {
+            "id": "q69",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most acrobatic",
+            "isNew": false
+        },
+        {
+            "id": "q70",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "'Weirdest' body functions",
+            "isNew": false
+        },
+        {
+            "id": "q71",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Biggest porn addict",
+            "isNew": false
+        },
+        {
+            "id": "q72",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most 'popular'",
+            "isNew": false
+        },
+        {
+            "id": "q73",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is most likely to be hiding a really weird superpower?",
+            "isNew": false
+        },
+        {
+            "id": "q74",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Water biscuit",
+            "isNew": false
+        },
+        {
+            "id": "q75",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to live in a big city",
+            "isNew": false
+        },
+        {
+            "id": "q76",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Best actor",
+            "isNew": false
+        },
+        {
+            "id": "q77",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Best porn actor (real)",
+            "isNew": false
+        },
+        {
+            "id": "q78",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most depressed mf",
+            "isNew": false
+        },
+        {
+            "id": "q79",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Least depressed mf",
+            "isNew": false
+        },
+        {
+            "id": "q80",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to live with just pets / animals",
+            "isNew": false
+        },
+        {
+            "id": "q81",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to live on a farm",
+            "isNew": false
+        },
+        {
+            "id": "q82",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to participate in Destroy Dick December",
+            "isNew": false
+        },
+        {
+            "id": "q83",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "First to fail NNN",
+            "isNew": false
+        },
+        {
+            "id": "q84",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Best looking in a suit (dapper)",
+            "isNew": false
+        },
+        {
+            "id": "q85",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Cares most for the environment",
+            "isNew": false
+        },
+        {
+            "id": "q86",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to get themselves in a car crash (provided we could all drive)",
+            "isNew": false
+        },
+        {
+            "id": "q87",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is the fastest learner?",
+            "isNew": false
+        },
+        {
+            "id": "q88",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to be secretly gay and have a boyfriend in another country",
+            "isNew": false
+        },
+        {
+            "id": "q89",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to stan for a music artist",
+            "isNew": false
+        },
+        {
+            "id": "q90",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most varied music taste",
+            "isNew": false
+        },
+        {
+            "id": "q91",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Least varied music taste",
+            "isNew": false
+        },
+        {
+            "id": "q92",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Probably sends a lot of nudes",
+            "isNew": false
+        },
+        {
+            "id": "q93",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Chillest (calmest) in general",
+            "isNew": false
+        },
+        {
+            "id": "q94",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Least chill (angry) in general",
+            "isNew": false
+        },
+        {
+            "id": "q95",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Been to the most foreign countries",
+            "isNew": false
+        },
+        {
+            "id": "q96",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most horny",
+            "isNew": false
+        },
+        {
+            "id": "q97",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to be sexually abstinent for life (as a choice, not because they don't pull)",
+            "isNew": false
+        },
+        {
+            "id": "q98",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who pulls the most?",
+            "isNew": false
+        },
+        {
+            "id": "q99",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is the most extroverted?",
+            "isNew": false
+        },
+        {
+            "id": "q100",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is the most introverted?",
+            "isNew": false
+        },
+        {
+            "id": "q101",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to betray someone for money",
+            "isNew": false
+        },
+        {
+            "id": "q102",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is the most assertive?",
+            "isNew": false
+        },
+        {
+            "id": "q103",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is the laziest?",
+            "isNew": false
+        },
+        {
+            "id": "q104",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is the most oblivious (social interactions, suggestive comments, jokes etc)?",
+            "isNew": false
+        },
+        {
+            "id": "q105",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is the quietest?",
+            "isNew": false
+        },
+        {
+            "id": "q106",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is the loudest?",
+            "isNew": false
+        },
+        {
+            "id": "q107",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most secretive person",
+            "isNew": false
+        },
+        {
+            "id": "q108",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most well behaved",
+            "isNew": false
+        },
+        {
+            "id": "q109",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to use horse / carriage as their main mode of transport",
+            "isNew": false
+        },
+        {
+            "id": "q110",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to kill a minority",
+            "isNew": false
+        },
+        {
+            "id": "q111",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to be killed by a minority",
+            "isNew": false
+        },
+        {
+            "id": "q112",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most racist",
+            "isNew": true
+        },
+        {
+            "id": "q113",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to know the recipe of an improvised explosive off by heart",
+            "isNew": true
+        },
+        {
+            "id": "q114",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to get arrested",
+            "isNew": false
+        },
+        {
+            "id": "q115",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to be first to kick the bucket",
+            "isNew": true
+        },
+        {
+            "id": "q116",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to be last to kick the bucket",
+            "isNew": true
+        },
+        {
+            "id": "q117",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who has the coolest eyes?",
+            "isNew": false
+        },
+        {
+            "id": "q118",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Whose face would be easiest to draw?",
+            "isNew": false
+        },
+        {
+            "id": "q119",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to join the army / navy / air force etc",
+            "isNew": false
+        },
+        {
+            "id": "q120",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who likes Christmas the most?",
+            "isNew": false
+        },
+        {
+            "id": "q121",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is probably cooking up some devious asf plan?",
+            "isNew": false
+        },
+        {
+            "id": "q122",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to get an STD",
+            "isNew": false
+        },
+        {
+            "id": "q123",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who has the most unexpected hobbies?",
+            "isNew": false
+        },
+        {
+            "id": "q124",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is the goofiest?",
+            "isNew": false
+        },
+        {
+            "id": "q125",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most 'picky' person'",
+            "isNew": false
+        },
+        {
+            "id": "q126",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most 'I don't mind, whatever you want' person",
+            "isNew": false
+        },
+        {
+            "id": "q127",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to become a film director",
+            "isNew": false
+        },
+        {
+            "id": "q128",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to have the highest paying job",
+            "isNew": true
+        },
+        {
+            "id": "q129",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to have the lowest paying job",
+            "isNew": true
+        },
+        {
+            "id": "q130",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who has the best death stare?",
+            "isNew": false
+        },
+        {
+            "id": "q131",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to be called pigeon",
+            "isNew": true
+        },
+        {
+            "id": "q132",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who would be best with a ranged weapon (bow and arrow, gun etc)?",
+            "isNew": true
+        },
+        {
+            "id": "q133",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who would have the most 'flare' if they were fighting with swords?",
+            "isNew": true
+        },
+        {
+            "id": "q134",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is the clumsiest?",
+            "isNew": true
+        },
+        {
+            "id": "q135",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to be kicked out of somewhere for 'looking suspicious'",
+            "isNew": true
+        },
+        {
+            "id": "q136",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to start a fight with a random person",
+            "isNew": true
+        },
+        {
+            "id": "q137",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to be involved in a scandal",
+            "isNew": true
+        },
+        {
+            "id": "q138",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who has the most complex vocabulary?",
+            "isNew": true
+        },
+        {
+            "id": "q139",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is the luckiest?",
+            "isNew": true
+        },
+        {
+            "id": "q140",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is the unluckiest?",
+            "isNew": true
+        },
+        {
+            "id": "q141",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is the most paranoid?",
+            "isNew": true
+        },
+        {
+            "id": "q142",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is the most likely to win the lottery, but forget to claim their prize?",
+            "isNew": true
+        },
+        {
+            "id": "q143",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is the best 'animal whisperer'?",
+            "isNew": true
+        },
+        {
+            "id": "q144",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who would animals hate the most?",
+            "isNew": true
+        },
+        {
+            "id": "q145",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who has the shortest attention span?",
+            "isNew": true
+        },
+        {
+            "id": "q146",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who has the largest wardrobe?",
+            "isNew": true
+        },
+        {
+            "id": "q147",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Most likely to fail a reCAPTCHA",
+            "isNew": true
+        },
+        {
+            "id": "q148",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is the most like Jensen Huang 2026?",
+            "isNew": true
+        },
+        {
+            "id": "q149",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who gets the most takeaways?",
+            "isNew": true
+        },
+        {
+            "id": "q150",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who is the most autistic?",
+            "isNew": true
+        },
+        {
+            "id": "q151",
+            "category": "SECTION VII · RarStek: Enough About You",
+            "text": "Who would lie about the most answers on this quiz?",
+            "isNew": true
         }
+        
     ]
 }
